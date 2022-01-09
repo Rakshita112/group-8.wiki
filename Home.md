@@ -16,3 +16,10 @@ hobbies: riding ,playing
 
 name :prabhu dharwad
 hobbies: travelling ,riding
+
+|Roll no.| Name| Hobbies| Address|
+|------|-----|-------|---------|
+|220| Rakshita kudtarkar| dancing, reading novels| Karwar|
+|217| Prabhu dharwad| travelling, riding| gadag|
+|224| Vibha hiremath| listening to music, reading novels| hubli|
+|222| Vishal borgave| riding, playing| belgaum|
